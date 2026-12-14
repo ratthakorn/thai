@@ -1,0 +1,1575 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>ภาษาไทย ป.3 — แนวข้อสอบกลางภาค 2/2569</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --fs: 1;
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --ink: #1e242b;
+      --muted: #52606d;
+      --plum: #6d28d9;
+      --plum-dark: #5b21b6;
+      --plum-soft: #f5f3ff;
+      --plum-border: #ddd6fe;
+      --rose: #e11d48;
+      --rose-soft: #fff1f2;
+      --rose-border: #fecdd3;
+      --amber: #d97706;
+      --amber-soft: #fffbeb;
+      --amber-border: #fde68a;
+      --teal: #0f766e;
+      --teal-dark: #115e59;
+      --teal-soft: #f0fdfa;
+      --teal-border: #99f6e4;
+      --green: #15803d;
+      --green-soft: #f0fdf4;
+      --green-border: #bbf7d0;
+      --border: #e6e1d8;
+      --radius: 20px;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: 'Noto Sans Thai', -apple-system, BlinkMacSystemFont, 'Sukhumvit Set', 'Thonburi', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: calc(18px * var(--fs));
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      padding: 0;
+      color: inherit;
+    }
+    input { font-family: inherit; }
+
+    /* Top Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1.5px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-align: left;
+    }
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #7c3aed, #e11d48);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 22px;
+      box-shadow: 0 3px 10px rgba(124, 58, 237, 0.28);
+    }
+    .brand-title { font-weight: 800; font-size: 18px; line-height: 1.2; color: #0f172a; }
+    .brand-sub { font-size: 13px; color: var(--muted); }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .size-group {
+      display: inline-flex;
+      background: #f1f5f9;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .size-btn {
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 800;
+      color: #475569;
+      transition: all 0.15s;
+    }
+    .size-btn.active { background: var(--plum); color: #fff; }
+
+    .nav-pill {
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s;
+    }
+    .nav-pill.amber { background: var(--amber-soft); color: #78350f; border: 1.5px solid var(--amber-border); }
+    .nav-pill.amber:hover { background: #fef3c7; }
+    .nav-pill.teal { background: var(--teal-soft); color: #134e4a; border: 1.5px solid var(--teal-border); }
+    .nav-pill.teal:hover { background: #ccfbf1; }
+
+    /* Container & Card */
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 20px 16px 72px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: 0 3px 12px rgba(30, 36, 43, 0.04);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #5b21b6 0%, #7c3aed 48%, #e11d48 100%);
+      border-radius: 26px;
+      padding: 28px 30px;
+      color: #fff;
+      box-shadow: 0 10px 26px rgba(91, 33, 182, 0.22);
+      margin-bottom: 20px;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: calc(14px * var(--fs));
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: calc(32px * var(--fs));
+      font-weight: 800;
+      line-height: 1.25;
+    }
+    .hero p {
+      margin: 0 0 22px;
+      font-size: calc(17px * var(--fs));
+      color: rgba(255, 255, 255, 0.94);
+      max-width: 780px;
+    }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 14px;
+      font-size: calc(16px * var(--fs));
+      font-weight: 800;
+      transition: transform 0.1s, background 0.15s;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-white { background: #fff; color: var(--plum-dark); box-shadow: 0 3px 10px rgba(0,0,0,0.12); }
+    .btn-white:hover { background: #fffbeb; }
+    .btn-gold { background: #fbbf24; color: #0f172a; box-shadow: 0 3px 10px rgba(0,0,0,0.12); }
+    .btn-gold:hover { background: #fcd34d; }
+    .btn-glass { background: rgba(255,255,255,0.18); color: #fff; border: 1.5px solid rgba(255,255,255,0.34); }
+    .btn-glass:hover { background: rgba(255,255,255,0.28); }
+    .btn-plum { background: var(--plum); color: #fff; }
+    .btn-plum:hover { background: var(--plum-dark); }
+    .btn-teal { background: var(--teal); color: #fff; }
+    .btn-teal:hover { background: var(--teal-dark); }
+    .btn-dark { background: #0f172a; color: #fff; }
+    .btn-dark:hover { background: #1e293b; }
+    .btn-soft { background: #f1f5f9; color: #334155; }
+    .btn-soft:hover { background: #e2e8f0; }
+    .btn-sm { padding: 8px 14px; font-size: calc(14px * var(--fs)); border-radius: 11px; }
+
+    /* Pills */
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: calc(13px * var(--fs));
+      font-weight: 800;
+    }
+    .pill-plum { background: var(--plum-soft); color: var(--plum-dark); border: 1px solid var(--plum-border); }
+    .pill-rose { background: var(--rose-soft); color: var(--rose); border: 1px solid var(--rose-border); }
+    .pill-amber { background: var(--amber-soft); color: #92400e; border: 1px solid var(--amber-border); }
+    .pill-teal { background: var(--teal-soft); color: #115e59; border: 1px solid var(--teal-border); }
+
+    /* Grids */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 20px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 20px; }
+    @media (max-width: 820px) { .grid-3 { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) {
+      .grid-3, .grid-2 { grid-template-columns: 1fr; }
+      .hero { padding: 22px 18px; }
+      .hero h1 { font-size: calc(25px * var(--fs)); }
+    }
+
+    .topic-chip-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 820px) { .topic-chip-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .topic-chip-grid { grid-template-columns: 1fr; } }
+
+    .topic-btn {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: all 0.15s;
+    }
+    .topic-btn:hover { border-color: var(--plum); background: var(--plum-soft); transform: translateY(-1px); }
+    .topic-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      background: var(--plum-soft);
+      color: var(--plum-dark);
+      font-weight: 800;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Quiz Sticky Bar */
+    .quiz-bar {
+      position: sticky;
+      top: 66px;
+      z-index: 30;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+    }
+    .timer-badge {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #0f172a;
+      color: #fcd34d;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-weight: 800;
+      font-size: 16px;
+    }
+
+    /* Question Cards */
+    .q-card { padding: 20px 22px; margin-bottom: 16px; }
+    .q-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .q-num {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--plum);
+      color: #fff;
+      font-size: calc(16px * var(--fs));
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .q-num.teal { background: var(--teal); }
+    .q-text {
+      font-size: calc(20px * var(--fs));
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.5;
+      margin: 4px 0 14px;
+    }
+    .q-highlight-box {
+      background: #faf7ff;
+      border: 2px dashed var(--plum-border);
+      border-radius: 16px;
+      padding: 14px 18px;
+      margin-bottom: 14px;
+      font-size: calc(21px * var(--fs));
+      font-weight: 800;
+      color: #3b0764;
+      line-height: 1.55;
+    }
+
+    .choices-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    @media (max-width: 640px) { .choices-grid { grid-template-columns: 1fr; } }
+
+    .choice-btn {
+      border: 2px solid #cbd5e1;
+      background: #fff;
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      text-align: left;
+      transition: all 0.15s;
+    }
+    .choice-btn:hover:not(:disabled) { border-color: var(--plum); background: var(--plum-soft); }
+    .choice-btn.selected { border-color: var(--plum); background: var(--plum-soft); box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.14); }
+    .choice-btn.correct { border-color: #16a34a !important; background: var(--green-soft) !important; }
+    .choice-btn.wrong { border-color: #dc2626 !important; background: var(--rose-soft) !important; }
+    .choice-letter {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: #f1f5f9;
+      color: #1e293b;
+      font-size: calc(15px * var(--fs));
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .choice-label {
+      font-size: calc(18px * var(--fs));
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.45;
+    }
+
+    .feedback-box {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      font-size: calc(16px * var(--fs));
+      line-height: 1.55;
+    }
+    .feedback-box.ok { background: var(--green-soft); border: 1.5px solid var(--green-border); color: #14532d; }
+    .feedback-box.no { background: var(--rose-soft); border: 1.5px solid var(--rose-border); color: #881337; }
+
+    /* Part 2 Subjective */
+    .part2-banner {
+      background: linear-gradient(135deg, #0f766e, #0d9488);
+      color: #fff;
+      border-radius: 20px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    .sub-input {
+      flex: 1;
+      min-width: 240px;
+      padding: 13px 16px;
+      border-radius: 14px;
+      border: 2px solid #cbd5e1;
+      font-size: calc(20px * var(--fs));
+      font-weight: 700;
+      outline: none;
+    }
+    .sub-input:focus { border-color: var(--teal); }
+    .sub-input.ok { border-color: #16a34a; background: var(--green-soft); }
+    .sub-input.no { border-color: #dc2626; background: var(--rose-soft); }
+
+    .chip-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .word-chip {
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      font-size: calc(16px * var(--fs));
+      font-weight: 700;
+      color: #1e293b;
+      transition: all 0.12s;
+    }
+    .word-chip:hover { background: var(--teal-soft); border-color: var(--teal); color: var(--teal-dark); }
+
+    .letter-box {
+      background: #fffdf7;
+      border: 2px solid #e7d8c5;
+      border-radius: 16px;
+      padding: 18px 20px;
+      font-size: calc(17px * var(--fs));
+      line-height: 1.75;
+      margin-bottom: 14px;
+    }
+
+    /* Study Table */
+    .study-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: calc(16px * var(--fs));
+    }
+    .study-table th, .study-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #e2e8f0;
+      text-align: left;
+    }
+    .study-table th { background: #f8fafc; font-weight: 800; color: #334155; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 60;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+    .toast-inner {
+      background: #0f172a;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 10px 20px;
+      border-radius: 999px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.22);
+    }
+
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff !important; color: #000 !important; font-size: 14px !important; }
+      .print-only { display: block !important; }
+    }
+    .print-only { display: none; }
+  </style>
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <button onclick="goHome()" class="brand">
+        <div class="brand-logo">ก</div>
+        <div>
+          <div class="brand-title">ภาษาไทย ป.3 (กลางภาค 2/2569)</div>
+          <div class="brand-sub">9 เรื่องครบขอบข่าย • ปรนัย 30 + อัตนัย 10</div>
+        </div>
+      </button>
+
+      <div class="nav-actions">
+        <!-- Font Size Controls -->
+        <div class="size-group" title="ปรับขนาดตัวอักษร">
+          <button id="fs1" onclick="setFontScale(1)" class="size-btn active">ก ใหญ่</button>
+          <button id="fs2" onclick="setFontScale(1.15)" class="size-btn">ก+ ใหญ่มาก</button>
+          <button id="fs3" onclick="setFontScale(1.3)" class="size-btn">ก++ ใหญ่พิเศษ</button>
+        </div>
+        <button onclick="openStudyView()" class="nav-pill amber">📖 สรุป 9 เรื่อง</button>
+        <button onclick="openAnswerKeyView()" class="nav-pill teal">🖨️ เฉลย / พิมพ์</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="appRoot" class="container no-print"></main>
+  <div id="printArea" class="print-only" style="max-width:860px; margin:0 auto; padding:20px;"></div>
+
+  <div id="toast" class="toast no-print">
+    <div id="toastInner" class="toast-inner"></div>
+  </div>
+
+<script>
+// ============================================================
+// 1. EXAM TOPICS (9 TOPICS MATCHING SCOPE POSTER)
+// ============================================================
+const TOPICS = [
+  { id: 't1', num: 1, name: 'คำอ่านถูกผิด', icon: '📣', desc: 'คำที่มักอ่านผิดระดับ ป.3' },
+  { id: 't2', num: 2, name: 'คำภาษาต่างประเทศ', icon: '🌍', desc: 'อังกฤษ บาลี-สันสกฤต จีน ญี่ปุ่น' },
+  { id: 't3', num: 3, name: 'ไม้ทัณฑฆาต (ตัวการันต์)', icon: '์', desc: '1 ตัว, 2 ตัว, และมีสระกำกับ' },
+  { id: 't4', num: 4, name: 'คำนาม', icon: '🐱', desc: 'คน สัตว์ สิ่งของ สถานที่' },
+  { id: 't5', num: 5, name: 'คำกริยา', icon: '🏃', desc: 'แสดงอาการหรือการกระทำ' },
+  { id: 't6', num: 6, name: 'คำสรรพนาม', icon: '👧', desc: 'คำใช้เรียกแทนชื่อ' },
+  { id: 't7', num: 7, name: 'คำวิเศษณ์', icon: '⭐', desc: 'ขยายคำนามหรือคำกริยา' },
+  { id: 't8', num: 8, name: 'การเขียนจดหมายลาครู', icon: '✉️', desc: 'ลาป่วย ลากิจ และ 5 องค์ประกอบ' },
+  { id: 't9', num: 9, name: 'ประเภทของประโยค', icon: '❓', desc: 'คำถาม บอกเล่า ปฏิเสธ ขอร้อง คำสั่ง' }
+];
+
+// ============================================================
+// 2. PART 1: 30 MULTIPLE-CHOICE QUESTIONS (ALL 9 TOPICS)
+// ============================================================
+const PART1_BANK = [
+  // --- เรื่อง 1: คำอ่านถูกผิด (4 ข้อ) ---
+  {
+    id: 'm1', topic: 't1', topicName: '1. คำอ่านถูกผิด', noReadBeforeCheck: true,
+    q: 'ข้อใดเขียนคำอ่านของคำว่า "สัปดาห์" ได้ถูกต้อง',
+    options: ['สับ-ดา', 'สับ-ปะ-ดา', 'สับ-พะ-ดา', 'สะ-ดา'],
+    answer: 'สับ-ดา',
+    explain: 'คำว่า "สัปดาห์" อ่านว่า สับ-ดา (ห การันต์ไม่ออกเสียง และ พ ไม่ต้องอ่านออกเสียง พะ)'
+  },
+  {
+    id: 'm2', topic: 't1', topicName: '1. คำอ่านถูกผิด', noReadBeforeCheck: true,
+    q: 'ข้อใดเขียนคำอ่านของคำว่า "ประวัติศาสตร์" ได้ถูกต้อง',
+    options: ['ปฺระ-หฺวัด-ติ-สาด', 'ปฺระ-วัด-ติ-สาด', 'ปฺระ-หฺวัด-สาด', 'ปะ-หฺวัด-ติ-สาด'],
+    answer: 'ปฺระ-หฺวัด-ติ-สาด',
+    explain: '"ประวัติศาสตร์" อ่านว่า ปฺระ-หฺวัด-ติ-สาด (มีเสียง ติ เชื่อมตรงกลาง และ ตฺร์ เป็นตัวการันต์ไม่ออกเสียง)'
+  },
+  {
+    id: 'm3', topic: 't1', topicName: '1. คำอ่านถูกผิด', noReadBeforeCheck: true,
+    q: 'คำว่า "ทะเลทราย" และ "ทรุดโทรม" ข้อใดอ่านถูกต้องทั้งสองคำ',
+    options: ['ทะ-เล-ซาย / ซุด-โซม', 'ทะ-เล-ทฺราย / ทฺรุด-โทฺรม', 'ทะ-เล-ซาย / ทฺรุด-โซม', 'ทะ-เล-ทาย / ซุด-โทม'],
+    answer: 'ทะ-เล-ซาย / ซุด-โซม',
+    explain: '"ทร" ในคำว่า ทราย, ทรุด, โทรม เป็นอักษรควบไม่แท้ จึงออกเสียงเป็น "ซ" ทั้งหมด'
+  },
+  {
+    id: 'm4', topic: 't1', topicName: '1. คำอ่านถูกผิด', noReadBeforeCheck: true,
+    q: 'ข้อใดอ่านออกเสียง "ผิด"',
+    options: ['อนุญาต อ่านว่า อะ-นุ-ยาด', 'ปรารถนา อ่านว่า ปฺราด-ถะ-หฺนา', 'กตัญญู อ่านว่า กะ-ตัน-ยู', 'บรรทุก อ่านว่า บัน-ระ-ทุก'],
+    answer: 'บรรทุก อ่านว่า บัน-ระ-ทุก',
+    explain: '"บรรทุก" ใช้ ร หัน (รร) อ่านว่า บัน-ทุก (ไม่อ่านว่า บัน-ระ-ทุก)'
+  },
+
+  // --- เรื่อง 2: คำที่มาจากภาษาต่างประเทศ (3 ข้อ) ---
+  {
+    id: 'm5', topic: 't2', topicName: '2. คำภาษาต่างประเทศ',
+    q: 'คำในข้อใดเป็นคำที่มาจาก "ภาษาจีน" ทั้งหมด',
+    options: ['ก๋วยเตี๋ยว เต้าหู้ ซาลาเปา', 'ไอศกรีม เค้ก แซนด์วิช', 'ศาสนา ปัญญา มหาวิทยาลัย', 'ซูชิ ราเมน คาราเต้'],
+    answer: 'ก๋วยเตี๋ยว เต้าหู้ ซาลาเปา',
+    explain: 'ก๋วยเตี๋ยว เต้าหู้ ซาลาเปา และติ่มซำ เป็นคำที่ยืมมาจากภาษาจีน'
+  },
+  {
+    id: 'm6', topic: 't2', topicName: '2. คำภาษาต่างประเทศ',
+    q: 'คำในข้อใดมาจาก "ภาษาอังกฤษ" ทั้งหมด',
+    options: ['ไอศกรีม เค้ก แซนด์วิช', 'ซาลาเปา ติ่มซำ เกี๊ยว', 'โรงเรียน ปัญญา ศาสนา', 'ซูชิ เต้าหู้ ก๋วยเตี๋ยว'],
+    answer: 'ไอศกรีม เค้ก แซนด์วิช',
+    explain: 'ไอศกรีม (ice cream), เค้ก (cake) และแซนด์วิช (sandwich) เป็นคำยืมจากภาษาอังกฤษ'
+  },
+  {
+    id: 'm7', topic: 't2', topicName: '2. คำภาษาต่างประเทศ',
+    q: 'คำว่า "ศาสนา", "ปัญญา", "มหาวิทยาลัย" เป็นคำที่มาจากภาษาใด',
+    options: ['ภาษาบาลี–สันสกฤต', 'ภาษาจีน', 'ภาษาอังกฤษ', 'ภาษาญี่ปุ่น'],
+    answer: 'ภาษาบาลี–สันสกฤต',
+    explain: 'คำว่า ศาสนา ปัญญา มหาวิทยาลัย มีลักษณะพยัญชนะและหลายพยางค์แบบภาษาบาลี–สันสกฤต'
+  },
+
+  // --- เรื่อง 3: ไม้ทัณฑฆาต / ตัวการันต์ (4 ข้อ) ---
+  {
+    id: 'm8', topic: 't3', topicName: '3. ไม้ทัณฑฆาต (ตัวการันต์)',
+    q: 'ไม้ทัณฑฆาต ( ์ ) มีหน้าที่สำคัญอย่างไร',
+    options: ['กำกับบนพยัญชนะที่ไม่ต้องการให้ออกเสียง', 'ทำให้พยัญชนะออกเสียงดังขึ้น', 'ใช้แยกคำสองคำออกจากกัน', 'ทำให้สระเสียงสั้นเป็นเสียงยาว'],
+    answer: 'กำกับบนพยัญชนะที่ไม่ต้องการให้ออกเสียง',
+    explain: 'ไม้ทัณฑฆาต ( ์ ) ใช้เขียนไว้บนพยัญชนะเพื่อบอกว่าพยัญชนะตัวนั้นไม่ต้องออกเสียง (เรียกว่า ตัวการันต์)'
+  },
+  {
+    id: 'm9', topic: 't3', topicName: '3. ไม้ทัณฑฆาต (ตัวการันต์)',
+    q: 'คำในข้อใดมีตัวการันต์เป็น "พยัญชนะ 2 ตัว"',
+    options: ['พระจันทร์', 'สัตว์', 'โทรศัพท์', 'อาจารย์'],
+    answer: 'พระจันทร์',
+    explain: '"พระจันทร์" มี ทร เป็นตัวการันต์ 2 ตัว (ไม่ออกเสียงทั้ง ท และ ร) ส่วน สัตว์ โทรศัพท์ อาจารย์ มีตัวการันต์ 1 ตัว'
+  },
+  {
+    id: 'm10', topic: 't3', topicName: '3. ไม้ทัณฑฆาต (ตัวการันต์)',
+    q: 'คำในข้อใดมีตัวการันต์เป็น "พยัญชนะที่มีสระกำกับ"',
+    options: ['บริสุทธิ์', 'ยักษ์', 'รถยนต์', 'วันศุกร์'],
+    answer: 'บริสุทธิ์',
+    explain: '"บริสุทธิ์" มี ธิ์ (พยัญชนะ ธ + สระอิ + ไม้ทัณฑฆาต) เป็นตัวการันต์ที่ไม่ออกเสียง'
+  },
+  {
+    id: 'm11', topic: 't3', topicName: '3. ไม้ทัณฑฆาต (ตัวการันต์)',
+    q: 'ข้อใดเขียนคำที่มีตัวการันต์ "ถูกต้อง"',
+    options: ['ภาพยนตร์', 'ภาพยนต์', 'ภาพยน์ต', 'ภาพยณต์'],
+    answer: 'ภาพยนตร์',
+    explain: '"ภาพยนตร์" สะกดด้วย ต ร์ (มีตัวการันต์ 2 ตัว คือ ตร์) อ่านว่า พาบ-พะ-ยน'
+  },
+
+  // --- เรื่อง 4: คำนาม (2 ข้อ) ---
+  {
+    id: 'm12', topic: 't4', topicName: '4. คำนาม',
+    q: 'คำนาม คือคำประเภทใด',
+    options: ['คำที่ใช้เรียกชื่อ คน สัตว์ สิ่งของ สถานที่', 'คำที่แสดงอาการหรือการกระทำ', 'คำที่ใช้เรียกแทนชื่อเพื่อไม่ให้ซ้ำ', 'คำที่ใช้ขยายคำอื่นให้ชัดเจนขึ้น'],
+    answer: 'คำที่ใช้เรียกชื่อ คน สัตว์ สิ่งของ สถานที่',
+    explain: 'คำนามคือคำที่ใช้เรียกชื่อ คน (เด็ก), สัตว์ (แมว), สิ่งของ (แอปเปิ้ล), สถานที่ (โรงเรียน)'
+  },
+  {
+    id: 'm13', topic: 't4', topicName: '4. คำนาม',
+    q: 'คำในข้อใดเป็น "คำนาม" ทั้งหมด',
+    options: ['เด็ก แมว แอปเปิ้ล โรงเรียน', 'วิ่ง อ่าน กิน นอน', 'ฉัน เธอ พวกเรา มัน', 'สวย ใหญ่ เร็ว มาก'],
+    answer: 'เด็ก แมว แอปเปิ้ล โรงเรียน',
+    explain: 'เด็ก (คน), แมว (สัตว์), แอปเปิ้ล (สิ่งของ), โรงเรียน (สถานที่) เป็นคำนามทั้งหมด'
+  },
+
+  // --- เรื่อง 5: คำกริยา (2 ข้อ) ---
+  {
+    id: 'm14', topic: 't5', topicName: '5. คำกริยา',
+    q: 'ประโยค "น้องอ่านหนังสืออยู่ในห้องสมุด" คำใดเป็น "คำกริยา"',
+    options: ['อ่าน', 'น้อง', 'หนังสือ', 'ห้องสมุด'],
+    answer: 'อ่าน',
+    explain: '"อ่าน" แสดงอาการหรือการกระทำของประธาน (น้อง) จึงเป็นคำกริยา'
+  },
+  {
+    id: 'm15', topic: 't5', topicName: '5. คำกริยา',
+    q: 'คำในข้อใดเป็น "คำกริยา" ทั้งหมด',
+    options: ['วิ่ง กิน นอน เขียน', 'กระเป๋า ดินสอ ยางลบ โต๊ะ', 'เธอ ฉัน เขา ท่าน', 'หวาน เค็ม สูง เตี้ย'],
+    answer: 'วิ่ง กิน นอน เขียน',
+    explain: 'วิ่ง กิน นอน เขียน เป็นคำที่แสดงอาการและการกระทำทั้งหมด'
+  },
+
+  // --- เรื่อง 6: คำสรรพนาม (2 ข้อ) ---
+  {
+    id: 'm16', topic: 't6', topicName: '6. คำสรรพนาม',
+    q: 'ประโยค "แมวของฉันชอบกินปลา มันตัวอ้วนมาก" คำใดเป็น "คำสรรพนาม" ทั้งหมด',
+    options: ['ฉัน, มัน', 'แมว, ปลา', 'ชอบ, กิน', 'อ้วน, มาก'],
+    answer: 'ฉัน, มัน',
+    explain: '"ฉัน" ใช้แทนตัวผู้พูด และ "มัน" ใช้แทนแมว เพื่อไม่ให้กล่าวชื่อซ้ำ จึงเป็นคำสรรพนาม'
+  },
+  {
+    id: 'm17', topic: 't6', topicName: '6. คำสรรพนาม',
+    q: 'คำสรรพนามในข้อใดใช้แทนผู้พูดและผู้ฟังรวมกันหลายคน',
+    options: ['พวกเรา', 'ฉัน', 'มัน', 'เธอ'],
+    answer: 'พวกเรา',
+    explain: '"พวกเรา" เป็นคำสรรพนามใช้แทนกลุ่มผู้พูดหลายคน'
+  },
+
+  // --- เรื่อง 7: คำวิเศษณ์ (2 ข้อ) ---
+  {
+    id: 'm18', topic: 't7', topicName: '7. คำวิเศษณ์',
+    q: 'ประโยค "พี่วิ่งเร็วมาก" คำว่า "เร็ว" และ "มาก" เป็นคำชนิดใด',
+    options: ['คำวิเศษณ์', 'คำนาม', 'คำสรรพนาม', 'คำกริยา'],
+    answer: 'คำวิเศษณ์',
+    explain: '"เร็ว" ขยายคำกริยา "วิ่ง" และ "มาก" ขยาย "เร็ว" เพื่อให้รายละเอียดชัดเจนขึ้น จึงเป็นคำวิเศษณ์'
+  },
+  {
+    id: 'm19', topic: 't7', topicName: '7. คำวิเศษณ์',
+    q: 'ข้อใดมีคำวิเศษณ์ขยาย "คำนาม"',
+    options: ['บ้านหลังนี้สวยและใหญ่มาก', 'ฉันตื่นนอน', 'พ่อไปทำงาน', 'พวกเราเรียนหนังสือ'],
+    answer: 'บ้านหลังนี้สวยและใหญ่มาก',
+    explain: 'คำว่า "สวย" และ "ใหญ่" เป็นคำวิเศษณ์ที่ขยายคำนาม "บ้าน" ให้เห็นลักษณะชัดเจนขึ้น'
+  },
+
+  // --- เรื่อง 8: การเขียนจดหมายลาครู (5 ข้อ) ---
+  {
+    id: 'm20', topic: 't8', topicName: '8. การเขียนจดหมายลาครู',
+    q: 'จดหมายลาครูแบ่งออกเป็นกี่ประเภท อะไรบ้าง',
+    options: ['2 ประเภท คือ ลาป่วย และ ลากิจ', '2 ประเภท คือ ลาเรียน และ ลาเที่ยว', '3 ประเภท คือ ลาป่วย ลากิจ และ ลาพักร้อน', '1 ประเภท คือ ลาหยุดทั่วไป'],
+    answer: '2 ประเภท คือ ลาป่วย และ ลากิจ',
+    explain: 'จดหมายลาครูสำหรับนักเรียนมี 2 ประเภท คือ จดหมายลาป่วย (เจ็บป่วย) และจดหมายลากิจ (มีธุระสำคัญ)'
+  },
+  {
+    id: 'm21', topic: 't8', topicName: '8. การเขียนจดหมายลาครู',
+    q: 'หากนักเรียนต้องไปทำบัตรประชาชนหรือไปทำธุระสำคัญกับครอบครัว ควรเขียนจดหมายประเภทใด',
+    options: ['จดหมายลากิจ', 'จดหมายลาป่วย', 'จดหมายสมัครเรียน', 'จดหมายเชิญ'],
+    answer: 'จดหมายลากิจ',
+    explain: 'การไปทำธุระสำคัญของครอบครัว หรือไปทำบัตรประชาชน เป็นเหตุผลของ "จดหมายลากิจ"'
+  },
+  {
+    id: 'm22', topic: 't8', topicName: '8. การเขียนจดหมายลาครู',
+    q: 'คำขึ้นต้นจดหมายลาครูข้อใดเหมาะสมและสุภาพที่สุด',
+    options: ['เรียน คุณครูประจำชั้น ป.3/1 ที่เคารพ', 'ถึง คุณครูที่รัก', 'สวัสดีจ้ะ คุณครู', 'กราบเรียน คุณครูเพื่อนรัก'],
+    answer: 'เรียน คุณครูประจำชั้น ป.3/1 ที่เคารพ',
+    explain: 'คำขึ้นต้นจดหมายลาครูที่สุภาพและถูกต้องคือ "เรียน คุณครูประจำชั้น ป.3/... ที่เคารพ"'
+  },
+  {
+    id: 'm23', topic: 't8', topicName: '8. การเขียนจดหมายลาครู',
+    q: 'คำลงท้ายจดหมายลาครูข้อใดใช้ได้ถูกต้องและสุภาพ',
+    options: ['ด้วยความเคารพอย่างสูง', 'รักและคิดถึงเสมอ', 'แล้วเจอกันใหม่นะ', 'ขอบคุณมากเลยจ้า'],
+    answer: 'ด้วยความเคารพอย่างสูง',
+    explain: 'คำลงท้ายจดหมายถึงคุณครูควรใช้ "ด้วยความเคารพอย่างสูง" หรือ "ขอแสดงความนับถือ" และลงชื่อนักเรียน'
+  },
+  {
+    id: 'm24', topic: 't8', topicName: '8. การเขียนจดหมายลาครู',
+    q: 'สิ่งใดที่ "ควรมีเพิ่มเติม" เพื่อยืนยันความจริงในจดหมายลาครู',
+    options: ['คำรับรองและลายมือชื่อของผู้ปกครอง', 'รูปถ่ายสถานที่ท่องเที่ยว', 'รายชื่อเพื่อนสนิทในห้อง', 'ตารางเรียนของสัปดาห์นั้น'],
+    answer: 'คำรับรองและลายมือชื่อของผู้ปกครอง',
+    explain: 'จดหมายลาครูควรมีคำรับรองของผู้ปกครอง (เช่น ขอรับรองว่าเป็นความจริง) พร้อมลงชื่อผู้ปกครองกำกับด้วย'
+  },
+
+  // --- เรื่อง 9: ประเภทของประโยค 5 ชนิด (6 ข้อ) ---
+  {
+    id: 'm25', topic: 't9', topicName: '9. ประเภทของประโยค',
+    q: 'ประโยค "วันนี้หนูจะไปโรงเรียนไหม?" เป็นประโยคชนิดใด',
+    options: ['ประโยคคำถาม', 'ประโยคบอกเล่า', 'ประโยคคำสั่ง', 'ประโยคขอร้อง'],
+    answer: 'ประโยคคำถาม',
+    explain: 'มีคำว่า "ไหม" เพื่อถามหาคำตอบ จึงเป็น "ประโยคคำถาม"'
+  },
+  {
+    id: 'm26', topic: 't9', topicName: '9. ประเภทของประโยค',
+    q: 'ประโยค "ฉันชอบอ่านหนังสือนิทานก่อนนอน" เป็นประโยคชนิดใด',
+    options: ['ประโยคบอกเล่า', 'ประโยคคำถาม', 'ประโยคปฏิเสธ', 'ประโยคคำสั่ง'],
+    answer: 'ประโยคบอกเล่า',
+    explain: 'เป็นประโยคที่แจ้งให้ทราบหรือเล่าเรื่องราวให้ฟัง ไม่มีคำถามหรือคำปฏิเสธ จึงเป็น "ประโยคบอกเล่า"'
+  },
+  {
+    id: 'm27', topic: 't9', topicName: '9. ประเภทของประโยค',
+    q: 'ประโยค "หนูไม่ได้ไปโรงเรียนในวันนี้" เป็นประโยคชนิดใด',
+    options: ['ประโยคปฏิเสธ', 'ประโยคบอกเล่า', 'ประโยคขอร้อง', 'ประโยคคำสั่ง'],
+    answer: 'ประโยคปฏิเสธ',
+    explain: 'มีคำว่า "ไม่ได้" แสดงการปฏิเสธ จึงเป็น "ประโยคปฏิเสธ"'
+  },
+  {
+    id: 'm28', topic: 't9', topicName: '9. ประเภทของประโยค',
+    q: 'ประโยค "ไปเก็บของเล่นเดี๋ยวนี้" เป็นประโยคชนิดใด',
+    options: ['ประโยคคำสั่ง', 'ประโยคขอร้อง', 'ประโยคบอกเล่า', 'ประโยคคำถาม'],
+    answer: 'ประโยคคำสั่ง',
+    explain: 'เป็นการสั่งให้ทำตามทันที ("ไปเก็บ...เดี๋ยวนี้") จึงเป็น "ประโยคคำสั่ง"'
+  },
+  {
+    id: 'm29', topic: 't9', topicName: '9. ประเภทของประโยค',
+    q: 'ประโยค "ช่วยปิดประตูให้หน่อยค่ะ" เป็นประโยคชนิดใด',
+    options: ['ประโยคขอร้อง', 'ประโยคคำสั่ง', 'ประโยคปฏิเสธ', 'ประโยคคำถาม'],
+    answer: 'ประโยคขอร้อง',
+    explain: 'มีคำว่า "ช่วย...ให้หน่อยค่ะ" เป็นการขอความช่วยเหลืออย่างสุภาพ จึงเป็น "ประโยคขอร้อง"'
+  },
+  {
+    id: 'm30', topic: 't9', topicName: '9. ประเภทของประโยค',
+    q: 'กลุ่มคำใดมักพบใน "ประโยคขอร้อง" ทั้งหมด',
+    options: ['ช่วย กรุณา โปรด ขอ', 'ไม่ มิใช่ ไม่ได้ ไม่อยาก', 'ใคร อะไร ที่ไหน เมื่อไร', 'ห้าม อย่า จง หยุด'],
+    answer: 'ช่วย กรุณา โปรด ขอ',
+    explain: 'ประโยคขอร้องมักมีคำว่า ช่วย, กรุณา, โปรด, ได้โปรด, ขอ อยู่ในประโยค'
+  }
+];
+
+// ============================================================
+// 3. PART 2: 10 SUBJECTIVE / SHORT-ANSWER QUESTIONS (10 PTS)
+// ============================================================
+const PART2_BANK = [
+  {
+    id: 's1', topicName: 'ตัวการันต์',
+    q: 'เขียนคำว่า "วันอาทิต__" ให้สมบูรณ์พร้อมตัวการันต์ที่ถูกต้อง',
+    placeholder: 'พิมพ์คำเต็ม เช่น อาทิตย์',
+    chips: ['อาทิตย์', 'อาทิตน์', 'อาทิตร์', 'อาทิตต์'],
+    answer: 'อาทิตย์',
+    accepted: ['อาทิตย์', 'วันอาทิตย์'],
+    explain: 'คำว่า "อาทิตย์" ใช้ ย การันต์ (ย์) → วันอาทิตย์'
+  },
+  {
+    id: 's2', topicName: 'ตัวการันต์',
+    q: 'เขียนคำว่า "วิทยาศาส___" ให้สมบูรณ์พร้อมตัวการันต์ที่ถูกต้อง',
+    placeholder: 'พิมพ์คำเต็ม เช่น วิทยาศาสตร์',
+    chips: ['วิทยาศาสตร์', 'วิทยาศาสต์', 'วิทยาศาสร์', 'วิทยาศาสน์'],
+    answer: 'วิทยาศาสตร์',
+    accepted: ['วิทยาศาสตร์'],
+    explain: 'คำว่า "วิทยาศาสตร์" ใช้ ต ร์ การันต์ (ตัวการันต์ 2 ตัว)'
+  },
+  {
+    id: 's3', topicName: 'คำอ่านถูกผิด',
+    q: 'เขียนคำอ่านของคำว่า "ปรารถนา" ให้ถูกต้อง (ใช้ขีดคั่นพยางค์)',
+    placeholder: 'พิมพ์คำอ่าน เช่น ปราด-ถะ-หนา',
+    chips: ['ปราด-ถะ-หนา', 'ปรา-ถะ-หนา', 'ปราด-นา', 'ปะ-ราด-ถะ-หนา'],
+    answer: 'ปราด-ถะ-หนา',
+    accepted: ['ปราด-ถะ-หนา', 'ปฺราด-ถะ-หฺนา', 'ปราดถะหนา'],
+    explain: '"ปรารถนา" อ่านว่า ปราด-ถะ-หนา (มีเสียง ถะ กึ่งกลาง)'
+  },
+  {
+    id: 's4', topicName: 'คำนาม',
+    q: 'จากประโยค "คุณแม่ซื้อส้มที่ตลาด" จงยกตัวอย่าง "คำนาม" มา 1 คำ',
+    placeholder: 'พิมพ์คำนาม 1 คำจากประโยค',
+    chips: ['คุณแม่', 'ส้ม', 'ตลาด', 'ซื้อ'],
+    answer: 'คุณแม่ / ส้ม / ตลาด',
+    accepted: ['คุณแม่', 'แม่', 'ส้ม', 'ตลาด'],
+    explain: 'คำนามในประโยคนี้มี 3 คำ ได้แก่ คุณแม่ (คน), ส้ม (สิ่งของ), และ ตลาด (สถานที่) ส่วน "ซื้อ" เป็นคำกริยา'
+  },
+  {
+    id: 's5', topicName: 'คำกริยา',
+    q: 'จากประโยค "สุนัขกระโดดข้ามรั้วสูง" คำใดคือ "คำกริยา"',
+    placeholder: 'พิมพ์คำกริยาจากประโยค',
+    chips: ['กระโดด', 'สุนัข', 'รั้ว', 'สูง'],
+    answer: 'กระโดด',
+    accepted: ['กระโดด', 'กระโดดข้าม', 'ข้าม'],
+    explain: '"กระโดด" (หรือ กระโดดข้าม) แสดงการกระทำของสุนัข จึงเป็นคำกริยา ส่วน "สูง" เป็นคำวิเศษณ์'
+  },
+  {
+    id: 's6', topicName: 'คำวิเศษณ์',
+    q: 'จากประโยค "ดอกมะลิมีกลิ่นหอมมาก" คำใดคือ "คำวิเศษณ์" (ตอบ 1 คำ)',
+    placeholder: 'พิมพ์คำวิเศษณ์จากประโยค',
+    chips: ['หอม', 'มาก', 'ดอกมะลิ', 'กลิ่น'],
+    answer: 'หอม (หรือ มาก)',
+    accepted: ['หอม', 'มาก', 'หอมมาก'],
+    explain: '"หอม" ขยายคำนาม "กลิ่น" และ "มาก" ขยาย "หอม" ทั้งสองคำเป็นคำวิเศษณ์'
+  },
+  {
+    id: 's7', topicName: 'ประเภทของประโยค',
+    q: 'ประโยค "กรุณาถอดรองเท้าก่อนเข้าห้องสมุด" เป็นประโยคชนิดใด',
+    placeholder: 'เช่น ประโยคขอร้อง',
+    chips: ['ประโยคขอร้อง', 'ประโยคคำสั่ง', 'ประโยคบอกเล่า', 'ประโยคปฏิเสธ', 'ประโยคคำถาม'],
+    answer: 'ประโยคขอร้อง',
+    accepted: ['ประโยคขอร้อง', 'ขอร้อง'],
+    explain: 'ขึ้นต้นด้วยคำว่า "กรุณา" เป็นการขอความร่วมมืออย่างสุภาพ จึงเป็น "ประโยคขอร้อง"'
+  },
+  {
+    id: 's8', topicName: 'ประเภทของประโยค',
+    q: 'ประโยค "เธอไม่ชอบกินผักบุ้งใช่ไหม" หากเปลี่ยนเป็น "ประโยคปฏิเสธ" สั้นๆ ที่บอกว่าไม่ชอบ จะเขียนได้อย่างไร',
+    placeholder: 'เช่น ฉันไม่ชอบกินผักบุ้ง',
+    chips: ['ฉันไม่ชอบกินผักบุ้ง', 'เธอไม่ชอบกินผักบุ้ง', 'ฉันชอบกินผักบุ้ง'],
+    answer: 'ฉันไม่ชอบกินผักบุ้ง',
+    accepted: ['ฉันไม่ชอบกินผักบุ้ง', 'เธอไม่ชอบกินผักบุ้ง', 'หนูไม่ชอบกินผักบุ้ง', 'ผมไม่ชอบกินผักบุ้ง', 'ไม่ชอบกินผักบุ้ง'],
+    explain: 'ประโยคปฏิเสธต้องมีคำว่า "ไม่" (เช่น ฉันไม่ชอบกินผักบุ้ง) และไม่มีคำถาม "ใช่ไหม" ต่อท้าย'
+  },
+  {
+    id: 's9', topicName: 'จดหมายลาครู',
+    isLetter: true,
+    letterPreview: `วันที่ 15 ธันวาคม 2569<br><strong>เรียน คุณครูประจำชั้น ป.3/1 ที่เคารพ</strong><br>&nbsp;&nbsp;&nbsp;&nbsp;ดิฉันขอลาหยุดเรียน เนื่องจาก<strong>ป่วยเป็นไข้หวัดและมีอาการไอ</strong> จึงไม่สามารถมาเรียนได้ตั้งแต่วันที่ 15–16 ธันวาคม 2569 รวม 2 วัน`,
+    q: 'จากข้อความจดหมายด้านบน เป็นจดหมายลาครูประเภทใด (ลาป่วย หรือ ลากิจ)',
+    placeholder: 'พิมพ์ ลาป่วย หรือ ลากิจ',
+    chips: ['ลาป่วย', 'ลากิจ'],
+    answer: 'ลาป่วย',
+    accepted: ['ลาป่วย', 'จดหมายลาป่วย'],
+    explain: 'เหตุผลคือ "ป่วยเป็นไข้หวัดและมีอาการไอ" ซึ่งเป็นการเจ็บป่วย จึงเป็น "จดหมายลาป่วย"'
+  },
+  {
+    id: 's10', topicName: 'จดหมายลาครู',
+    q: 'เขียน "คำลงท้าย" จดหมายลาครูที่สุภาพมา 1 ข้อความ',
+    placeholder: 'เช่น ด้วยความเคารพอย่างสูง',
+    chips: ['ด้วยความเคารพอย่างสูง', 'ขอแสดงความนับถือ', 'รักและคิดถึง'],
+    answer: 'ด้วยความเคารพอย่างสูง (หรือ ขอแสดงความนับถือ)',
+    accepted: ['ด้วยความเคารพอย่างสูง', 'ขอแสดงความนับถือ', 'ด้วยความเคารพ'],
+    explain: 'คำลงท้ายจดหมายลาครูที่สุภาพและนิยมใช้คือ "ด้วยความเคารพอย่างสูง" หรือ "ขอแสดงความนับถือ"'
+  }
+];
+
+// ============================================================
+// 4. STATE & STORAGE
+// ============================================================
+const STORAGE_KEY = 'thai_p3_midterm_history_v1';
+let state = {
+  view: 'home', // home | quiz | result | study | answerKey
+  mode: 'practice', // practice | exam
+  filter: 'all', // all | part1 | part2 | t1..t9 | wrong
+  fontScale: 1,
+  part1List: [],
+  ans1: {},
+  chk1: {},
+  ans2: {},
+  chk2: {},
+  showChips: true,
+  timerSec: 50 * 60,
+  timerHandle: null,
+  history: []
+};
+
+function loadHistory() {
+  try {
+    const r = localStorage.getItem(STORAGE_KEY);
+    if (r) state.history = JSON.parse(r);
+  } catch (e) { state.history = []; }
+}
+function saveHistory(entry) {
+  state.history.unshift(entry);
+  if (state.history.length > 10) state.history = state.history.slice(0, 10);
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state.history)); } catch (e) {}
+}
+
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function buildPart1(randomize = false) {
+  const base = randomize ? shuffle(PART1_BANK) : PART1_BANK.slice();
+  return base.map((item, idx) => ({
+    ...item,
+    num: idx + 1,
+    options: shuffle(item.options)
+  }));
+}
+
+// ============================================================
+// 5. FONT SCALE, SPEECH & TOAST
+// ============================================================
+function setFontScale(scale) {
+  state.fontScale = scale;
+  document.documentElement.style.setProperty('--fs', scale);
+  [1, 1.15, 1.3].forEach((val, idx) => {
+    const btn = document.getElementById(`fs${idx + 1}`);
+    if (btn) btn.classList.toggle('active', Math.abs(scale - val) < 0.01);
+  });
+  showToast(scale === 1 ? 'ขนาดตัวอักษร: ใหญ่' : (scale === 1.15 ? 'ขนาดตัวอักษร: ใหญ่มาก' : 'ขนาดตัวอักษร: ใหญ่พิเศษ'));
+}
+
+function speakThai(text) {
+  if (!('speechSynthesis' in window)) { showToast('เบราว์เซอร์นี้ไม่รองรับเสียงอ่าน'); return; }
+  try {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'th-TH';
+    u.rate = 0.92;
+    const voices = window.speechSynthesis.getVoices() || [];
+    const th = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('th'));
+    if (th) u.voice = th;
+    window.speechSynthesis.speak(u);
+  } catch (e) {}
+}
+
+let toastTimer = null;
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  const inner = document.getElementById('toastInner');
+  if (!el || !inner) return;
+  inner.textContent = msg;
+  el.style.opacity = '1';
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { el.style.opacity = '0'; }, 2000);
+}
+
+// ============================================================
+// 6. TIMER & NAVIGATION
+// ============================================================
+function stopTimer() { if (state.timerHandle) { clearInterval(state.timerHandle); state.timerHandle = null; } }
+function startTimer() {
+  stopTimer();
+  state.timerSec = 50 * 60;
+  state.timerHandle = setInterval(() => {
+    state.timerSec--;
+    const el = document.getElementById('timerDisplay');
+    if (el) el.textContent = formatTime(state.timerSec);
+    if (state.timerSec <= 0) { stopTimer(); submitExam(); }
+  }, 1000);
+}
+function formatTime(sec) {
+  const m = Math.floor(Math.max(0, sec) / 60);
+  const s = Math.max(0, sec) % 60;
+  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+}
+
+function goHome() { stopTimer(); state.view = 'home'; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+function openStudyView() { stopTimer(); state.view = 'study'; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+function openAnswerKeyView() { stopTimer(); state.view = 'answerKey'; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+
+function startQuiz(mode = 'practice', filter = 'all') {
+  stopTimer();
+  state.mode = mode;
+  state.filter = filter;
+  state.view = 'quiz';
+  state.ans1 = {};
+  state.chk1 = {};
+  state.ans2 = {};
+  state.chk2 = {};
+  if (mode === 'exam') startTimer();
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function shuffleQuestions() {
+  state.part1List = buildPart1(true);
+  showToast('สลับลำดับข้อสอบและตัวเลือกชุดใหม่แล้วครับ');
+  render();
+}
+
+function selectChoice(qId, opt) {
+  if (state.mode === 'practice' && state.chk1[qId]) return;
+  state.ans1[qId] = opt;
+  render();
+}
+function checkP1(qId) {
+  if (!state.ans1[qId]) { showToast('กรุณาเลือกคำตอบก่อนตรวจครับ'); return; }
+  state.chk1[qId] = true;
+  render();
+}
+
+function normThai(s) { return (s || '').replace(/\s+/g, '').replace(/[“”"'.?]/g, '').trim(); }
+function isP2Ok(q, val) {
+  const clean = normThai(val);
+  if (!clean) return false;
+  return q.accepted.some(a => normThai(a) === clean);
+}
+function updateP2(qId, val) { state.ans2[qId] = val; }
+function pickChip(qId, chip) {
+  if (state.mode === 'practice' && state.chk2[qId]) return;
+  state.ans2[qId] = chip;
+  render();
+}
+function checkP2(qId) {
+  if (!(state.ans2[qId] || '').trim()) { showToast('กรุณาพิมพ์หรือแตะเลือกคำตอบก่อนตรวจครับ'); return; }
+  state.chk2[qId] = true;
+  render();
+}
+
+function computeScores() {
+  let p1 = 0, p2 = 0;
+  const wrongIds = [];
+  const byTopic = {};
+  TOPICS.forEach(t => { byTopic[t.id] = { name: t.name, ok: 0, total: 0 }; });
+
+  state.part1List.forEach(q => {
+    byTopic[q.topic].total++;
+    if (state.ans1[q.id] === q.answer) { p1++; byTopic[q.topic].ok++; }
+    else wrongIds.push(q.id);
+  });
+  PART2_BANK.forEach(q => {
+    if (isP2Ok(q, state.ans2[q.id])) p2++;
+    else wrongIds.push(q.id);
+  });
+  return { p1, p2, total: p1 + p2, max: 40, wrongIds, byTopic };
+}
+
+function submitExam() {
+  stopTimer();
+  state.part1List.forEach(q => { state.chk1[q.id] = true; });
+  PART2_BANK.forEach(q => { state.chk2[q.id] = true; });
+  const sc = computeScores();
+  saveHistory({
+    date: new Date().toLocaleString('th-TH', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' }),
+    mode: state.mode === 'exam' ? 'จำลองสอบ' : 'ฝึกทำ',
+    score: sc.total,
+    max: sc.max
+  });
+  state.view = 'result';
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function retryWrongOnly() {
+  const sc = computeScores();
+  if (!sc.wrongIds.length) { showToast('เก่งมาก! ตอบถูกครบทุกข้อแล้วครับ'); return; }
+  state.mode = 'practice';
+  state.filter = 'wrong';
+  sc.wrongIds.forEach(id => {
+    if (id.startsWith('m')) { delete state.ans1[id]; delete state.chk1[id]; }
+    else { delete state.ans2[id]; delete state.chk2[id]; }
+  });
+  state.view = 'quiz';
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// ============================================================
+// 7. PRINT WORKSHEET
+// ============================================================
+function triggerPrint(withAnswers = false) {
+  document.getElementById('printArea').innerHTML = `
+    <div style="font-family:'Noto Sans Thai',sans-serif; color:#111;">
+      <div style="text-align:center; border-bottom:2px solid #222; padding-bottom:10px; margin-bottom:14px;">
+        <h1 style="font-size:20px; font-weight:800; margin:0;">แบบฝึกหัดเตรียมสอบกลางภาค วิชาภาษาไทย ป.3 (ภาคเรียนที่ 2/2569)</h1>
+        <p style="font-size:13px; margin:4px 0 0;">${withAnswers ? 'ชุดเฉลยสำหรับผู้ปกครองตรวจ' : 'ชื่อ-สกุล ........................................................... ชั้น ป.3/....... เลขที่ .........'} | คะแนนเต็ม 40 คะแนน</p>
+      </div>
+      <h2 style="font-size:15px; font-weight:800; margin:10px 0 8px;">ตอนที่ 1 ข้อสอบปรนัย 30 ข้อ (30 คะแนน)</h2>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+        ${state.part1List.map(q => `
+          <div style="border:1px solid #ddd; border-radius:8px; padding:8px; font-size:12.5px; break-inside:avoid;">
+            <div style="font-weight:700; margin-bottom:4px;">${q.num}. ${q.q}</div>
+            ${q.options.map((o, i) => `<div style="${withAnswers && o === q.answer ? 'font-weight:800; color:#15803d; text-decoration:underline;' : ''}">${['ก.','ข.','ค.','ง.'][i]} ${o}</div>`).join('')}
+          </div>
+        `).join('')}
+      </div>
+      <div style="page-break-before:always;"></div>
+      <h2 style="font-size:15px; font-weight:800; margin:8px 0 8px;">ตอนที่ 2 ข้อสอบอัตนัย 10 ข้อ (10 คะแนน)</h2>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        ${PART2_BANK.map((q, i) => `
+          <div style="border:1px solid #ddd; border-radius:8px; padding:10px; font-size:13px; break-inside:avoid;">
+            <div style="font-weight:700;">${i + 1}. (${q.topicName}) ${q.q}</div>
+            ${q.isLetter ? `<div style="background:#f8fafc; padding:6px 10px; margin:6px 0; border-radius:6px; font-size:12px;">${q.letterPreview}</div>` : ''}
+            ${withAnswers
+              ? `<div style="color:#15803d; font-weight:800; margin-top:4px;">เฉลย: ${q.answer} — <span style="font-weight:400; color:#333;">${q.explain}</span></div>`
+              : `<div style="margin-top:8px;">ตอบ: ___________________________________________________________</div>`
+            }
+          </div>
+        `).join('')}
+      </div>
+    </div>
+  `;
+  window.print();
+}
+
+// ============================================================
+// 8. VIEW RENDERERS
+// ============================================================
+function render() {
+  const root = document.getElementById('appRoot');
+  if (state.view === 'home') root.innerHTML = renderHome();
+  else if (state.view === 'quiz') root.innerHTML = renderQuiz();
+  else if (state.view === 'result') root.innerHTML = renderResult();
+  else if (state.view === 'study') root.innerHTML = renderStudy();
+  else if (state.view === 'answerKey') root.innerHTML = renderAnswerKey();
+}
+
+function renderHome() {
+  return `
+    <section class="hero">
+      <div class="hero-badge">📘 ขอบข่ายสอบกลางภาค 2/2569 • วิชาภาษาไทย ป.3</div>
+      <h1>ฝึกทำข้อสอบภาษาไทย ป.3</h1>
+      <p>
+        ครบทั้ง <strong>9 หัวข้อตามขอบข่าย</strong> — <strong>ปรนัย 30 ข้อ</strong> และ <strong>อัตนัย 10 ข้อ</strong> (รวม 40 คะแนน) ออกแบบตัวอักษรขนาดใหญ่ อ่านสบายตา ปรับขยายเพิ่มได้ มีเฉลยพร้อมคำอธิบายและหน้าสรุปบทเรียนครบทุกเรื่อง
+      </p>
+      <div class="hero-btns">
+        <button onclick="startQuiz('practice','all')" class="btn btn-white">▶️ โหมดฝึกทำ (ตรวจทีละข้อ + เฉลย)</button>
+        <button onclick="startQuiz('exam','all')" class="btn btn-gold">⏱️ โหมดจำลองสอบ (50 นาที)</button>
+        <button onclick="shuffleQuestions()" class="btn btn-glass">🔀 สลับโจทย์ใหม่</button>
+      </div>
+    </section>
+
+    <!-- 2 Main Parts -->
+    <div class="grid-2">
+      <div class="card" style="padding:20px; display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <span class="pill pill-plum">ตอนที่ 1 • 30 ข้อ (30 คะแนน)</span>
+          <h2 style="margin:10px 0 6px; font-size:calc(20px * var(--fs)); font-weight:800;">ข้อสอบปรนัย 4 ตัวเลือก</h2>
+          <p style="margin:0 0 16px; color:var(--muted); font-size:calc(15px * var(--fs));">ครอบคลุมครบทั้ง 9 เรื่อง ตั้งแต่คำอ่านถูกผิด ตัวการันต์ คำยืม ชนิดของคำ จดหมายลาครู และประโยค 5 ชนิด</p>
+        </div>
+        <button onclick="startQuiz('practice','part1')" class="btn btn-plum" style="width:100%;">ฝึกเฉพาะปรนัย 30 ข้อ →</button>
+      </div>
+
+      <div class="card" style="padding:20px; border:2px solid var(--teal-border); background:linear-gradient(180deg,#fff,#f0fdfa); display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <span class="pill pill-teal">ตอนที่ 2 • 10 ข้อ (10 คะแนน)</span>
+          <h2 style="margin:10px 0 6px; font-size:calc(20px * var(--fs)); font-weight:800;">ข้อสอบอัตนัย (เขียนตอบสั้น)</h2>
+          <p style="margin:0 0 16px; color:var(--muted); font-size:calc(15px * var(--fs));">ฝึกเขียนคำที่มีตัวการันต์ คำอ่าน แยกชนิดของคำ ระบุชนิดประโยค และเติมจดหมายลาครู พร้อมปุ่มชิปช่วยพิมพ์บน iPad</p>
+        </div>
+        <button onclick="startQuiz('practice','part2')" class="btn btn-teal" style="width:100%;">ฝึกเฉพาะอัตนัย 10 ข้อ →</button>
+      </div>
+    </div>
+
+    <!-- 9 Topics Quick Practice -->
+    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+      <h2 style="margin:0; font-size:calc(20px * var(--fs)); font-weight:800;">🎯 เลือกฝึกแยกตามขอบข่ายทั้ง 9 เรื่อง</h2>
+      <button onclick="openStudyView()" class="nav-pill amber">📖 อ่านสรุปทั้ง 9 เรื่องก่อนทำ</button>
+    </div>
+
+    <div class="topic-chip-grid">
+      ${TOPICS.map(t => `
+        <button onclick="startQuiz('practice','${t.id}')" class="topic-btn">
+          <div class="topic-num">${t.num}</div>
+          <div>
+            <div style="font-weight:800; font-size:calc(16px * var(--fs)); color:#0f172a;">${t.icon} ${t.name}</div>
+            <div style="font-size:calc(13px * var(--fs)); color:var(--muted);">${t.desc}</div>
+          </div>
+        </button>
+      `).join('')}
+    </div>
+
+    <!-- History Card -->
+    <div class="card" style="padding:18px 20px;">
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:8px;">
+        <h3 style="margin:0; font-size:calc(17px * var(--fs)); font-weight:800;">📊 ประวัติคะแนนการฝึกทำล่าสุด</h3>
+        <span style="font-size:13px; color:var(--muted);">บันทึกในเครื่องอัตโนมัติ</span>
+      </div>
+      ${state.history.length === 0
+        ? `<p style="margin:0; font-size:calc(15px * var(--fs)); color:var(--muted);">ยังไม่มีประวัติคะแนน เริ่มฝึกทำได้เลยครับ!</p>`
+        : `<div style="display:flex; flex-direction:column; gap:6px;">
+            ${state.history.slice(0, 5).map(h => `
+              <div style="display:flex; justify-content:space-between; background:#f8fafc; padding:8px 12px; border-radius:10px; font-size:calc(14px * var(--fs));">
+                <span>${h.date} • ${h.mode}</span>
+                <strong style="color:var(--plum);">${h.score} / ${h.max} คะแนน</strong>
+              </div>
+            `).join('')}
+          </div>`
+      }
+    </div>
+  `;
+}
+
+function renderQuiz() {
+  const isTopicFilter = state.filter.startsWith('t');
+  const showP1 = state.filter === 'all' || state.filter === 'part1' || state.filter === 'wrong' || isTopicFilter;
+  const showP2 = state.filter === 'all' || state.filter === 'part2' || state.filter === 'wrong';
+
+  let p1List = state.part1List;
+  if (isTopicFilter) p1List = p1List.filter(q => q.topic === state.filter);
+  else if (state.filter === 'wrong') p1List = p1List.filter(q => !state.chk1[q.id]);
+
+  let p2List = PART2_BANK;
+  if (state.filter === 'wrong') p2List = p2List.filter(q => !state.chk2[q.id]);
+
+  const totalQ = (showP1 ? p1List.length : 0) + (showP2 ? p2List.length : 0);
+  const doneQ = (showP1 ? p1List.filter(q => state.ans1[q.id]).length : 0) + (showP2 ? p2List.filter(q => (state.ans2[q.id] || '').trim()).length : 0);
+
+  return `
+    <div class="card quiz-bar">
+      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+        <button onclick="goHome()" class="btn btn-soft btn-sm">← หน้าหลัก</button>
+        <span class="pill ${state.mode === 'exam' ? 'pill-amber' : 'pill-plum'}">${state.mode === 'exam' ? '⏱️ โหมดจำลองสอบ' : '🎯 โหมดฝึกทำ'}</span>
+        <span style="font-weight:800; font-size:calc(15px * var(--fs));">ทำแล้ว ${doneQ} / ${totalQ} ข้อ</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px;">
+        ${state.mode === 'exam' ? `<span id="timerDisplay" class="timer-badge">${formatTime(state.timerSec)}</span>` : ''}
+        <button onclick="submitExam()" class="btn btn-plum btn-sm">ส่งคำตอบ & ดูคะแนน</button>
+      </div>
+    </div>
+
+    ${showP1 && p1List.length > 0 ? `
+      <section style="margin-bottom:28px;">
+        <h2 style="margin:0 0 12px; font-size:calc(22px * var(--fs)); font-weight:800; color:var(--plum-dark);">ตอนที่ 1: ข้อสอบปรนัย (${p1List.length} ข้อ)</h2>
+        ${p1List.map(q => {
+          const chosen = state.ans1[q.id];
+          const checked = !!state.chk1[q.id];
+          const ok = chosen === q.answer;
+          const canRead = !q.noReadBeforeCheck || checked;
+          return `
+            <div class="card q-card">
+              <div class="q-head">
+                <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+                  <span class="q-num">${q.num}</span>
+                  <span class="pill pill-plum">${q.topicName}</span>
+                </div>
+                ${canRead
+                  ? `<button onclick="speakThai('${q.q.replace(/'/g, "\\'")}')" class="nav-pill amber" style="padding:6px 12px; font-size:13px;">🔊 อ่านโจทย์</button>`
+                  : `<span style="font-size:13px; color:var(--muted); font-weight:600;">(ข้อวัดการอ่าน — ฟังเสียงได้หลังตรวจ)</span>`
+                }
+              </div>
+
+              <div class="q-text">${q.q}</div>
+
+              <div class="choices-grid">
+                ${q.options.map((opt, oi) => {
+                  let cls = 'choice-btn';
+                  if (checked) {
+                    if (opt === q.answer) cls += ' correct';
+                    else if (opt === chosen && opt !== q.answer) cls += ' wrong';
+                  } else if (opt === chosen) cls += ' selected';
+                  return `
+                    <button onclick="selectChoice('${q.id}','${opt.replace(/'/g, "\\'")}')" ${checked && state.mode === 'practice' ? 'disabled' : ''} class="${cls}">
+                      <div style="display:flex; align-items:center; gap:12px;">
+                        <span class="choice-letter">${['ก','ข','ค','ง'][oi]}</span>
+                        <span class="choice-label">${opt}</span>
+                      </div>
+                      ${checked && opt === q.answer ? '<span style="color:#16a34a; font-weight:900; font-size:20px;">✓</span>' : ''}
+                      ${checked && opt === chosen && opt !== q.answer ? '<span style="color:#dc2626; font-weight:900; font-size:20px;">✗</span>' : ''}
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+
+              ${state.mode === 'practice' ? `
+                <div style="margin-top:14px;">
+                  ${!checked
+                    ? `<button onclick="checkP1('${q.id}')" class="btn btn-dark btn-sm">ตรวจคำตอบข้อนี้</button>`
+                    : `<div class="feedback-box ${ok ? 'ok' : 'no'}">
+                        <div style="font-weight:800; margin-bottom:4px;">${ok ? '✅ เก่งมาก! ตอบถูกต้องครับ' : `❌ ยังไม่ถูก — คำตอบที่ถูกต้องคือ "${q.answer}"`}</div>
+                        <div>${q.explain}</div>
+                      </div>`
+                  }
+                </div>
+              ` : ''}
+            </div>
+          `;
+        }).join('')}
+      </section>
+    ` : ''}
+
+    ${showP2 && p2List.length > 0 ? `
+      <section style="margin-bottom:28px;">
+        <div class="part2-banner">
+          <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+            <div>
+              <span style="background:#fbbf24; color:#0f172a; font-size:13px; font-weight:800; padding:4px 12px; border-radius:999px;">ตอนที่ 2 • 10 ข้อ (10 คะแนน)</span>
+              <h2 style="margin:8px 0 0; font-size:calc(22px * var(--fs)); font-weight:800;">ข้อสอบอัตนัย (เขียนตอบสั้น)</h2>
+            </div>
+            <button onclick="state.showChips=!state.showChips; render();" class="btn btn-glass btn-sm">
+              ${state.showChips ? '🙈 ซ่อนปุ่มคำช่วย (ฝึกพิมพ์เอง)' : '👆 แสดงปุ่มคำช่วย (สำหรับ iPad)'}
+            </button>
+          </div>
+          <p style="margin:8px 0 0; font-size:calc(15px * var(--fs)); color:#ccfbf1;">
+            พิมพ์คำตอบลงในช่อง หรือแตะปุ่มคำช่วยด้านล่างแต่ละข้อได้เลยครับ (กดซ่อนปุ่มคำช่วยได้หากต้องการฝึกพิมพ์เองล้วนๆ)
+          </p>
+        </div>
+
+        ${p2List.map((q, idx) => {
+          const val = state.ans2[q.id] || '';
+          const checked = !!state.chk2[q.id];
+          const ok = isP2Ok(q, val);
+          return `
+            <div class="card q-card">
+              <div class="q-head">
+                <div style="display:flex; align-items:center; gap:10px;">
+                  <span class="q-num teal">${idx + 1}</span>
+                  <span class="pill pill-teal">${q.topicName}</span>
+                </div>
+                <button onclick="speakThai('${q.q.replace(/'/g, "\\'")}')" class="nav-pill amber" style="padding:6px 12px; font-size:13px;">🔊 อ่านโจทย์</button>
+              </div>
+
+              ${q.isLetter ? `<div class="letter-box">${q.letterPreview}</div>` : ''}
+              <div class="q-text">${q.q}</div>
+
+              <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:stretch;">
+                <input type="text" value="${val.replace(/"/g, '&quot;')}" oninput="updateP2('${q.id}', this.value)" ${checked && state.mode === 'practice' ? 'readonly' : ''} placeholder="${q.placeholder}" class="sub-input ${checked ? (ok ? 'ok' : 'no') : ''}" />
+                ${state.mode === 'practice' && !checked ? `<button onclick="checkP2('${q.id}')" class="btn btn-teal">ตรวจข้อนี้</button>` : ''}
+              </div>
+
+              ${state.showChips && !(checked && state.mode === 'practice') ? `
+                <div class="chip-row">
+                  ${q.chips.map(c => `<button type="button" onclick="pickChip('${q.id}','${c}')" class="word-chip">${c}</button>`).join('')}
+                </div>
+              ` : ''}
+
+              ${checked && state.mode === 'practice' ? `
+                <div class="feedback-box ${ok ? 'ok' : 'no'}">
+                  <div style="font-weight:800; margin-bottom:4px;">${ok ? '✅ ถูกต้อง! เก่งมากครับ' : `❌ ยังไม่ถูก — เฉลยคือ: "${q.answer}"`}</div>
+                  <div>${q.explain}</div>
+                </div>
+              ` : ''}
+            </div>
+          `;
+        }).join('')}
+      </section>
+    ` : ''}
+
+    <div style="text-align:center;">
+      <button onclick="submitExam()" class="btn btn-plum" style="padding:15px 32px; font-size:calc(18px * var(--fs));">✅ ส่งคำตอบทั้งหมด & สรุปผลคะแนน</button>
+    </div>
+  `;
+}
+
+function renderResult() {
+  const sc = computeScores();
+  const pct = Math.round((sc.total / sc.max) * 100);
+  const badge = pct >= 85 ? { emoji: '🏆', title: 'ยอดเยี่ยมมาก! พร้อมสอบกลางภาคแล้วครับ', color: '#15803d' }
+              : pct >= 65 ? { emoji: '🌟', title: 'ทำได้ดีมาก! ทบทวนข้อที่ผิดอีกนิดจะเต็มเลย', color: '#b45309' }
+              : { emoji: '💪', title: 'สู้ๆ ครับ! ลองอ่านสรุป 9 เรื่องแล้วฝึกใหม่อีกรอบนะ', color: '#e11d48' };
+
+  return `
+    <div class="card" style="padding:28px 24px; text-align:center; margin-bottom:20px;">
+      <div style="font-size:56px;">${badge.emoji}</div>
+      <h1 style="margin:6px 0; font-size:calc(26px * var(--fs)); font-weight:800; color:${badge.color};">${badge.title}</h1>
+      <div style="font-size:calc(44px * var(--fs)); font-weight:900; color:#0f172a; margin:10px 0;">
+        ${sc.total} <span style="font-size:calc(20px * var(--fs)); color:#64748b;">/ ${sc.max} คะแนน (${pct}%)</span>
+      </div>
+
+      <div class="grid-2" style="max-width:600px; margin:20px auto; text-align:left;">
+        <div style="padding:16px; border-radius:16px; background:var(--plum-soft); border:1.5px solid var(--plum-border);">
+          <div style="font-size:14px; font-weight:800; color:var(--plum-dark);">ตอนที่ 1 (ปรนัย 30 ข้อ)</div>
+          <div style="font-size:28px; font-weight:900; margin-top:4px;">${sc.p1} / 30</div>
+        </div>
+        <div style="padding:16px; border-radius:16px; background:var(--teal-soft); border:1.5px solid var(--teal-border);">
+          <div style="font-size:14px; font-weight:800; color:var(--teal-dark);">ตอนที่ 2 (อัตนัย 10 ข้อ)</div>
+          <div style="font-size:28px; font-weight:900; margin-top:4px;">${sc.p2} / 10</div>
+        </div>
+      </div>
+
+      <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:10px;">
+        ${sc.wrongIds.length > 0 ? `<button onclick="retryWrongOnly()" class="btn btn-plum">🔁 ฝึกซ้ำเฉพาะข้อที่ผิด (${sc.wrongIds.length} ข้อ)</button>` : ''}
+        <button onclick="shuffleQuestions(); startQuiz('practice','all');" class="btn btn-gold">🔀 สลับโจทย์ฝึกชุดใหม่</button>
+        <button onclick="goHome()" class="btn btn-soft">🏠 กลับหน้าหลัก</button>
+      </div>
+    </div>
+
+    <div class="card" style="padding:20px; margin-bottom:20px;">
+      <h2 style="margin:0 0 12px; font-size:calc(19px * var(--fs)); font-weight:800;">📊 วิเคราะห์คะแนนปรนัยแยกตาม 9 หัวข้อ (สำหรับผู้ปกครอง)</h2>
+      <div class="grid-3" style="margin-bottom:0;">
+        ${TOPICS.map(t => {
+          const stat = sc.byTopic[t.id];
+          const good = stat.ok === stat.total;
+          return `
+            <div style="padding:12px 14px; border-radius:14px; background:${good ? 'var(--green-soft)' : '#f8fafc'}; border:1.5px solid ${good ? 'var(--green-border)' : '#e2e8f0'}; display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-weight:700; font-size:calc(15px * var(--fs));">${t.num}. ${t.name}</span>
+              <strong style="color:${good ? 'var(--green)' : 'var(--rose)'}; font-size:calc(16px * var(--fs));">${stat.ok}/${stat.total}</strong>
+            </div>
+          `;
+        }).join('')}
+      </div>
+    </div>
+
+    <div class="card" style="padding:20px;">
+      <h2 style="margin:0 0 12px; font-size:calc(19px * var(--fs)); font-weight:800;">📋 เฉลยตอนที่ 2 (อัตนัย 10 ข้อ)</h2>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        ${PART2_BANK.map((q, i) => {
+          const u = state.ans2[q.id] || '(ไม่ได้ตอบ)';
+          const ok = isP2Ok(q, state.ans2[q.id]);
+          return `
+            <div class="feedback-box ${ok ? 'ok' : 'no'}" style="margin:0;">
+              <div><strong>${i + 1}. (${q.topicName})</strong> ${q.q}</div>
+              <div style="margin-top:4px;">คำตอบที่เขียน: <strong>${u}</strong> | เฉลย: <strong style="text-decoration:underline;">${q.answer}</strong></div>
+              <div style="font-size:calc(14px * var(--fs)); opacity:0.9; margin-top:2px;">${q.explain}</div>
+            </div>
+          `;
+        }).join('')}
+      </div>
+    </div>
+  `;
+}
+
+function renderStudy() {
+  return `
+    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
+      <div>
+        <h1 style="margin:0; font-size:calc(24px * var(--fs)); font-weight:800;">📖 สรุปเนื้อหา 9 เรื่องก่อนสอบ (ภาษาไทย ป.3)</h1>
+        <p style="margin:4px 0 0; font-size:calc(15px * var(--fs)); color:var(--muted);">สรุปตรงตามใบความรู้ทั้ง 9 หัวข้อ ตัวอักษรใหญ่อ่านง่าย</p>
+      </div>
+      <button onclick="goHome()" class="btn btn-soft btn-sm">← กลับหน้าหลัก</button>
+    </div>
+
+    <!-- 1. คำอ่านถูกผิด -->
+    <div class="card" style="padding:20px; margin-bottom:16px;">
+      <h2 style="margin:0 0 10px; font-size:calc(20px * var(--fs)); font-weight:800; color:var(--plum-dark);">1. คำอ่านถูกผิดที่ออกสอบบ่อย</h2>
+      <table class="study-table">
+        <thead><tr><th>คำเขียน</th><th>คำอ่านที่ถูกต้อง</th><th>จุดที่ต้องระวัง</th></tr></thead>
+        <tbody>
+          <tr><td><strong>สัปดาห์</strong></td><td>สับ-ดา</td><td>ไม่อ่าน สับ-ปะ-ดา</td></tr>
+          <tr><td><strong>ประวัติศาสตร์</strong></td><td>ปฺระ-หฺวัด-ติ-สาด</td><td>มีเสียง ติ เชื่อมตรงกลาง</td></tr>
+          <tr><td><strong>ปรารถนา</strong></td><td>ปฺราด-ถะ-หฺนา</td><td>มีเสียง ถะ คั่นกลาง</td></tr>
+          <tr><td><strong>ทะเลทราย / ทรุดโทรม</strong></td><td>ทะ-เล-ซาย / ซุด-โซม</td><td>ทร ควบไม่แท้ ออกเสียง ซ</td></tr>
+          <tr><td><strong>บรรทุก</strong></td><td>บัน-ทุก</td><td>รร (ร หัน) อ่าน บัน-ทุก</td></tr>
+          <tr><td><strong>อนุญาต</strong></td><td>อะ-นุ-ยาด</td><td>ไม่มีสระอิ (ไม่เขียน อนุญาติ)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 2. คำที่มาจากภาษาต่างประเทศ -->
+    <div class="card" style="padding:20px; margin-bottom:16px;">
+      <h2 style="margin:0 0 10px; font-size:calc(20px * var(--fs)); font-weight:800; color:var(--plum-dark);">2. คำที่มาจากภาษาต่างประเทศ</h2>
+      <div class="grid-2" style="margin-bottom:0;">
+        <div style="background:var(--rose-soft); padding:14px; border-radius:14px; border:1px solid var(--rose-border);">
+          <strong>🇬🇧 ภาษาอังกฤษ:</strong> ไอศกรีม, เค้ก, แซนด์วิช, คอมพิวเตอร์, ฟุตบอล
+        </div>
+        <div style="background:var(--plum-soft); padding:14px; border-radius:14px; border:1px solid var(--plum-border);">
+          <strong>🙏 บาลี–สันสกฤต:</strong> โรงเรียน, ศาสนา, มหาวิทยาลัย, ปัญญา, ศึกษา
+        </div>
+        <div style="background:var(--green-soft); padding:14px; border-radius:14px; border:1px solid var(--green-border);">
+          <strong>🥟 ภาษาจีน:</strong> ก๋วยเตี๋ยว, เต้าหู้, ซาลาเปา, ติ่มซำ, เกี๊ยว
+        </div>
+        <div style="background:var(--amber-soft); padding:14px; border-radius:14px; border:1px solid var(--amber-border);">
+          <strong>🍣 ภาษาญี่ปุ่น:</strong> ซูชิ, ราเมน, คาราเต้, ยูโด
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. ไม้ทัณฑฆาต -->
+    <div class="card" style="padding:20px; margin-bottom:16px;">
+      <h2 style="margin:0 0 10px; font-size:calc(20px * var(--fs)); font-weight:800; color:var(--plum-dark);">3. ไม้ทัณฑฆาต (ตัวการันต์ ์ )</h2>
+      <p style="margin:0 0 10px;">หน้าที่: กำกับบนพยัญชนะที่ไม่ต้องการให้ออกเสียง มี 3 แบบ:</p>
+      <div class="grid-3" style="margin-bottom:0;">
+        <div style="background:#f8fafc; padding:12px; border-radius:12px; border:1px solid #e2e8f0;">
+          <strong>ตัวการันต์ 1 ตัว</strong><br/>สัตว์, อาทิตย์, รถยนต์, โทรศัพท์, อาจารย์
+        </div>
+        <div style="background:#f8fafc; padding:12px; border-radius:12px; border:1px solid #e2e8f0;">
+          <strong>ตัวการันต์ 2 ตัว</strong><br/>พระจันทร์, วิทยาศาสตร์, ภาพยนตร์, คณิตศาสตร์
+        </div>
+        <div style="background:#f8fafc; padding:12px; border-radius:12px; border:1px solid #e2e8f0;">
+          <strong>ตัวการันต์มีสระกำกับ</strong><br/>บริสุทธิ์, ศักดิ์สิทธิ์, รามเกียรติ์, พันธุ์
+        </div>
+      </div>
+    </div>
+
+    <!-- 4-7. ชนิดของคำ 4 ชนิด -->
+    <div class="card" style="padding:20px; margin-bottom:16px;">
+      <h2 style="margin:0 0 10px; font-size:calc(20px * var(--fs)); font-weight:800; color:var(--plum-dark);">4–7. ชนิดของคำ 4 ชนิด (นาม • กริยา • สรรพนาม • วิเศษณ์)</h2>
+      <div class="grid-2" style="margin-bottom:0;">
+        <div style="background:#eff6ff; padding:14px; border-radius:14px; border:1px solid #bfdbfe;">
+          <strong>4. คำนาม:</strong> ใช้เรียกชื่อ คน สัตว์ สิ่งของ สถานที่<br/><em>ตัวอย่าง:</em> เด็ก, แมว, แอปเปิ้ล, โรงเรียน
+        </div>
+        <div style="background:var(--rose-soft); padding:14px; border-radius:14px; border:1px solid var(--rose-border);">
+          <strong>5. คำกริยา:</strong> แสดงอาการหรือการกระทำของประธาน<br/><em>ตัวอย่าง:</em> วิ่ง, อ่าน, กิน, นอน
+        </div>
+        <div style="background:var(--green-soft); padding:14px; border-radius:14px; border:1px solid var(--green-border);">
+          <strong>6. คำสรรพนาม:</strong> ใช้แทนคน สัตว์ สิ่งของ ไม่ให้กล่าวซ้ำ<br/><em>ตัวอย่าง:</em> ฉัน, เธอ, พวกเรา, มัน
+        </div>
+        <div style="background:var(--plum-soft); padding:14px; border-radius:14px; border:1px solid var(--plum-border);">
+          <strong>7. คำวิเศษณ์:</strong> ขยายคำนามหรือคำกริยาให้ชัดเจนขึ้น<br/><em>ตัวอย่าง:</em> บ้าน<strong>สวย</strong>, บ้าน<strong>ใหญ่</strong>, วิ่ง<strong>เร็ว</strong>, รัก<strong>มาก</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8. การเขียนจดหมายลาครู -->
+    <div class="card" style="padding:20px; margin-bottom:16px;">
+      <h2 style="margin:0 0 10px; font-size:calc(20px * var(--fs)); font-weight:800; color:var(--plum-dark);">8. การเขียนจดหมายลาครู (2 ประเภท & 5 ขั้นตอน)</h2>
+      <div class="grid-2" style="margin-bottom:12px;">
+        <div style="background:var(--rose-soft); padding:14px; border-radius:14px; border:1px solid var(--rose-border);">
+          <strong>1. ลาป่วย:</strong> เจ็บป่วยมาเรียนไม่ได้ เช่น ป่วยเป็นไข้ ไอ ท้องเสีย
+        </div>
+        <div style="background:#eff6ff; padding:14px; border-radius:14px; border:1px solid #bfdbfe;">
+          <strong>2. ลากิจ:</strong> มีธุระสำคัญ เช่น ไปธุระครอบครัว ไปหาหมอ ทำบัตรประชาชน
+        </div>
+      </div>
+      <div class="letter-box" style="margin-bottom:0;">
+        <div style="text-align:right;">วันที่ 25 พฤศจิกายน 2569</div>
+        <div><strong>เรียน คุณครูประจำชั้น ป.3/1 ที่เคารพ</strong></div>
+        <div style="text-indent:2em;">ดิฉันขอลาหยุดเรียน เนื่องจากป่วยเป็นไข้หวัดและมีอาการไอ จึงไม่สามารถมาเรียนได้ตั้งแต่วันที่ 25–27 พฤศจิกายน 2569 รวม 3 วัน เมื่อหายดีแล้วจะมาเรียนตามปกติ</div>
+        <div style="text-align:right; margin-top:8px;">ด้วยความเคารพอย่างสูง<br/>(เด็กหญิงตัวอย่าง ใจดี)</div>
+      </div>
+    </div>
+
+    <!-- 9. ประเภทของประโยค 5 ชนิด -->
+    <div class="card" style="padding:20px;">
+      <h2 style="margin:0 0 10px; font-size:calc(20px * var(--fs)); font-weight:800; color:var(--plum-dark);">9. ประเภทของประโยค 5 ชนิด</h2>
+      <table class="study-table">
+        <thead><tr><th>ชนิดของประโยค</th><th>คำสังเกตเด่น</th><th>ตัวอย่าง</th></tr></thead>
+        <tbody>
+          <tr><td><strong>1. ประโยคคำถาม</strong></td><td>อะไร, ใคร, ที่ไหน, เมื่อไร, ทำไม, ไหม</td><td>วันนี้หนูจะไปโรงเรียนไหม?</td></tr>
+          <tr><td><strong>2. ประโยคบอกเล่า</strong></td><td>แจ้งให้ทราบ / เล่าเรื่องราว</td><td>ฉันชอบอ่านหนังสือ</td></tr>
+          <tr><td><strong>3. ประโยคปฏิเสธ</strong></td><td>ไม่, มิใช่, ไม่ได้, ไม่ชอบ, ไม่อยาก</td><td>หนูไม่ได้ไปโรงเรียนในวันนี้</td></tr>
+          <tr><td><strong>4. ประโยคคำสั่ง</strong></td><td>ไป, ทำ, หยุด, นั่ง, ห้าม, อย่า</td><td>ไปเก็บของเล่นเดี๋ยวนี้</td></tr>
+          <tr><td><strong>5. ประโยคขอร้อง</strong></td><td>ช่วย, ขอ, ได้โปรด, กรุณา</td><td>ช่วยปิดประตูให้หน่อยค่ะ</td></tr>
+        </tbody>
+      </table>
+    </div>
+  `;
+}
+
+function renderAnswerKey() {
+  return `
+    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:18px;">
+      <div>
+        <h1 style="margin:0; font-size:calc(22px * var(--fs)); font-weight:800;">🖨️ เฉลยข้อสอบ & พิมพ์ใบงาน (40 ข้อ)</h1>
+        <p style="margin:4px 0 0; font-size:calc(14px * var(--fs)); color:var(--muted);">พิมพ์เป็นกระดาษข้อสอบเปล่าให้น้องทำ หรือพิมพ์พร้อมเฉลยสำหรับผู้ปกครองตรวจ</p>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:8px;">
+        <button onclick="triggerPrint(false)" class="btn btn-plum btn-sm">🖨️ พิมพ์ใบข้อสอบ (เปล่า)</button>
+        <button onclick="triggerPrint(true)" class="btn btn-teal btn-sm">🖨️ พิมพ์พร้อมเฉลย</button>
+        <button onclick="goHome()" class="btn btn-soft btn-sm">← กลับหน้าหลัก</button>
+      </div>
+    </div>
+
+    <div class="card" style="padding:18px; margin-bottom:18px;">
+      <h2 style="margin:0 0 12px; font-size:calc(18px * var(--fs)); font-weight:800; color:var(--plum-dark);">เฉลยตอนที่ 1: ข้อสอบปรนัย 30 ข้อ</h2>
+      <div class="grid-2" style="margin-bottom:0; gap:10px;">
+        ${state.part1List.map(q => `
+          <div style="padding:12px 14px; border-radius:12px; background:#f8fafc; border:1px solid #e2e8f0; font-size:calc(14px * var(--fs));">
+            <div><strong>${q.num}. (${q.topicName})</strong> ${q.q}</div>
+            <div style="color:var(--green); font-weight:800; margin-top:4px;">✓ เฉลย: ${q.answer}</div>
+            <div style="color:var(--muted); font-size:calc(13px * var(--fs));">${q.explain}</div>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+
+    <div class="card" style="padding:18px;">
+      <h2 style="margin:0 0 12px; font-size:calc(18px * var(--fs)); font-weight:800; color:var(--teal-dark);">เฉลยตอนที่ 2: ข้อสอบอัตนัย 10 ข้อ</h2>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        ${PART2_BANK.map((q, i) => `
+          <div style="padding:12px 14px; border-radius:12px; background:var(--teal-soft); border:1px solid var(--teal-border); font-size:calc(15px * var(--fs));">
+            <div><strong>${i + 1}. (${q.topicName})</strong> ${q.q}</div>
+            <div style="color:var(--green); font-weight:800; margin-top:4px;">✓ เฉลย: ${q.answer}</div>
+            <div style="color:#334155; font-size:calc(13.5px * var(--fs));">${q.explain}</div>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+  `;
+}
+
+// Initialize
+loadHistory();
+state.part1List = buildPart1(false);
+render();
+</script>
+</body>
+</html>
